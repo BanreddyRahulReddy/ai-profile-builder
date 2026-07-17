@@ -1,0 +1,5 @@
+.env
+run.log
+profile_output.md
+__pycache__/
+*.pyc
